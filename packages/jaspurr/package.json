@@ -21,7 +21,7 @@
         "jotai": "^2.20.1",
         "react": "^19.2.6",
         "react-dom": "^19.2.6",
-        "react-router": "^8.3.0"
+        "react-router": "^8.5.1"
     },
     "devDependencies": {
         "@eslint/js": "^10.0.1",
